@@ -33,6 +33,22 @@ ai-skills/
 │   ├── remove-ai-style/         # 中英文去 AI 风格
 │   └── content-rewrite/         # 多平台内容分发
 │
+├── paperspine/          # PaperSpine 论文写作套件（12 个）
+│   ├── paper-spine/             # 主入口，全流程
+│   ├── paper-spine-ui/          # 配置界面
+│   ├── paper-spine-intake/      # 素材摄入
+│   ├── paper-spine-research/    # 文献研究
+│   ├── paper-spine-citation/    # 引用管理
+│   ├── paper-spine-rewrite/     # 改写已有论文
+│   ├── paper-spine-build/       # 从素材构筑论文
+│   ├── paper-spine-latex/       # LaTeX 生成/检查/PDF
+│   ├── paper-spine-audit/       # 审计完整性
+│   ├── paper-spine-translate/   # 翻译（中英文）
+│   ├── paper-spine-humanize/    # 降重/人性化
+│   └── paper-spine-update/      # 更新安装
+│
+├── find-skills/         # Skill 搜索发现工具
+│
 └── README.md
 ```
 
@@ -43,7 +59,9 @@ ai-skills/
 | Khazix | 5 | 日常工具（资讯、写作、清理） |
 | Nature | 11 | 学术论文全链路 |
 | Humanizer | 5 | AI 降重/人性化 |
-| **总计** | **21** | |
+| PaperSpine | 12 | 论文全流程写作 |
+| find-skills | 1 | Skill 搜索发现 |
+| **总计** | **34** | |
 
 ## 🔗 相关仓库
 
